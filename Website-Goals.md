@@ -5,6 +5,7 @@ Purpose of the Website:
 - The website must be capable of calculating a person’s average monthly loan payment through the use of a loan calculator
 - The website must provide various blog posts on a range of financial topics ranging from; tips for investing, retirement advice, and understanding compound interests, just to name a few. 
 - The website must provide information to any upcoming events in association with, or related to the blog posts stated above.
+- The website must provide proper security for users, as well as privacy of their information.
 
 Intended audience:
 - Persons seeking financial assistance in the form of various types of loans
