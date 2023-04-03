@@ -1,5 +1,3 @@
-Website Goals (intended audience, purpose of website)
-
 Website Goals
 
 Purpose of the Website:
