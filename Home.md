@@ -6,7 +6,7 @@ Nexus Financial Institution Wiki
 * Chad Chung 816007720
 * Jahmel Homer - 816016335
 
-**Wiki Sections**
+**Wiki Sections: -**
 * Content Structure
 * Functionality
 * Project Overview
