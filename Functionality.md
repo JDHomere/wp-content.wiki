@@ -1,4 +1,4 @@
-Query 1
+* Query 1
 Location: archive-member.php
 Description: 
 Post type “question” is used to answer all of the frequently asked questions of the users on the website. Figure 1 shows how the code queries all the posts from post type “question” and displays the title of the frequently asked question of each post as a button. When the button is pressed the content/answers to the frequently asked questions are displayed right beneath each title.
@@ -10,7 +10,7 @@ Figure 1
 
 
 
-Query 2
+* Query 2
 Location: single-service.php
 Description: 
 Post type “member” is used to list all the members that are related to a specific service. These are the members that can be consulted for assistance on that particular service. Members are listed in ascending order based on the job position that they have. A portrait thumbnail with the same dimensions are used for each member with a clickable link of their names. The link would take the user to the member’s own page for further consultation. 
@@ -21,7 +21,7 @@ Figure 2
 
 
 
-Query 3
+* Query 3
 Location: single-member.php
 Description: 
 The get_field() function returns all of the services associated with a particular member. If related services are found, the service title and first thirty (30) words of the content would be displayed. The title of the service would be a permalink taking the user to that service’s page.
