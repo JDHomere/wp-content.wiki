@@ -10,6 +10,7 @@ Content Structure (site map, content type, page templates)
  * Frequently Asked Questions
  * Photo gallery
  * Review (comments on the blog)
+ * Testimonials
 
 **Page Templates**
  * Home
