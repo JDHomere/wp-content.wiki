@@ -72,3 +72,20 @@ can also upload files.
 ### Editor – can manage links and moderate comments. They also have the ability to edit, create, 
 delete and read any post or page.
 ### Event Planner – can delete, create, publish or read any event.
+
+
+
+## Users
+### UN: admin
+### PWD: admin
+<hr>
+### UN: chad
+### PWD: chad
+### UN: jahmel
+### PWD: jahmel
+### UN: kareem
+### PWD: kareem
+### UN: keon
+### PWD: keon
+### UN: phaedra
+### PWD: phaedra
