@@ -1,6 +1,6 @@
-* Query 1
-Location: archive-member.php
-Description: 
+## Query 1
+### Location: archive-member.php
+### Description: 
 Post type “question” is used to answer all of the frequently asked questions of the users on the website. Figure 1 shows how the code queries all the posts from post type “question” and displays the title of the frequently asked question of each post as a button. When the button is pressed the content/answers to the frequently asked questions are displayed right beneath each title.
 
 <img width="365" alt="figure-1" src="https://user-images.githubusercontent.com/61286557/229972682-d8da1686-b81f-4cb0-8f47-296a8870e9fa.PNG">
