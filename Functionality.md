@@ -1,1 +1,93 @@
-Functionality (queries, user roles, search)
+Query 1
+Location: archive-member.php
+Description: 
+Post type “question” is used to answer all of the frequently asked questions of the users on the website. Figure 1 shows how the code queries all the posts from post type “question” and displays the title of the frequently asked question of each post as a button. When the button is pressed the content/answers to the frequently asked questions are displayed right beneath each title.
+<img width="365" alt="figure-1" src="https://user-images.githubusercontent.com/61286557/229972682-d8da1686-b81f-4cb0-8f47-296a8870e9fa.PNG">
+
+Figure 1
+
+
+
+
+
+
+
+
+
+
+
+
+Query 2
+Location: single-service.php
+Description: 
+Post type “member” is used to list all the members that are related to a specific service. These are the members that can be consulted for assistance on that particular service. Members are listed in ascending order based on the job position that they have. A portrait thumbnail with the same dimensions are used for each member with a clickable link of their names. The link would take the user to the member’s own page for further consultation. 
+ 
+Figure 2
+
+
+
+
+Query 3
+Location: single-member.php
+Description: 
+The get_field() function returns all of the services associated with a particular member. If related services are found, the service title and first thirty (30) words of the content would be displayed. The title of the service would be a permalink taking the user to that service’s page.
+ 
+Figure 3
+
+
+
+
+
+
+
+
+
+
+
+
+Query 4
+Location: archive-event.php
+Description: 
+All posts for post type “event” are displayed with a dateTime() function that uses a custom field called event_date to format the day/time/year of each particular event. The title of the event is displayed along with an excerpt if available. However, if no excerpt is available then the first 18 words of the event are displayed. All events have a permalink called “view details” that takes the user to that single event’s page.
+ 
+
+
+
+
+
+
+
+Query 5
+Location: archive-service.php
+Description: 
+Post type “testimony” is used to list all the testimonies of past clients. The clients’ testimonies are listed firstly, with their names being listed at the end of each testimony.
+   
+
+
+
+
+
+
+
+
+
+
+
+
+Query 6
+Location: page.php
+Description: 
+The page is firstly checked for a parent page. If found then the page title and content is displayed. Child pages are then checked for, and if any child pages are found the title of the child page is displayed as a link taking the user to that child page. 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
