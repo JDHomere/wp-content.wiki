@@ -78,7 +78,6 @@ delete and read any post or page.
 ## Users
 ### UN: admin
 ### PWD: admin
-<hr>
 ### UN: chad
 ### PWD: chad
 ### UN: jahmel
