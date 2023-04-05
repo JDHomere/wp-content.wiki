@@ -58,3 +58,17 @@ The page is firstly checked for a parent page. If found then the page title and 
  
 <img width="431" alt="figure-6" src="https://user-images.githubusercontent.com/61286557/229973344-74a15faf-5519-4c6a-ba45-2226348a99b1.PNG">
 figure 6
+
+
+## User Roles
+### Administrator – has access to entire backend and can edit all general capabilities, including the 
+dashboard, files, etc, can edit theme options, services, fields and events. They also possess the 
+ability to create, edit, delete and read any post, including private posts. All pages can also be 
+edited, created, deleted or read by the admin. Plugins are also managed by the admin as well as 
+users and their roles.
+### Service Coordinator – can edit all services as well as read posts.
+### Author - can edit, delete and publish posts, as well delete and edit already published posts. They 
+can also upload files.
+### Editor – can manage links and moderate comments. They also have the ability to edit, create, 
+delete and read any post or page.
+### Event Planner – can delete, create, publish or read any event.
